@@ -1,0 +1,22 @@
+# @author Terminal Art Gallery
+# @tag animal
+# @tag cute
+# @desc A cute sitting cat with big eyes and whiskers
+      /\_/\
+     ( o.o )
+      > ^ <
+     /     \
+    /       \
+   |  _   _  |
+   | | | | | |
+   | |_| |_| |
+   |         |
+   |  |   |  |
+   |  |   |  |
+   |  |___|  |
+   |         |
+   |         |
+    \_______/
+      |   |
+      |   |
+      meow!

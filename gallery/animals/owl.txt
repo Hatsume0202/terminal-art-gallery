@@ -1,0 +1,26 @@
+# @author Terminal Art Gallery
+# @tag animal
+# @tag bird
+# @desc A wise owl perched on a branch under the moonlight
+          ___
+        .'   '.
+       /  o o  \
+      |    ^    |
+       \  '-'  /
+        '.____.'
+       /        \
+      / /|    |\ \
+     / / |    | \ \
+    /_/  |    |  \_\
+        /      \
+       /   ||   \
+      /    ||    \
+     /     ||     \
+    /______||______\
+         /    \
+        /  ()  \
+       /________\
+       \________/
+        |      |
+        |      |
+        hoot!

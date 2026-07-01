@@ -1,0 +1,41 @@
+# @author Terminal Art Gallery
+# @tag abstract
+# @tag geometric
+# @tag celestial
+# @desc A five-pointed star with intricate geometric patterns
+                    .
+                   ,O,
+                  ,OOO,
+         .       ,OOOOO,       .
+        ,O,     ,OOOOOOO,     ,O,
+       ,OOO,   ,OOOOOOOOO,   ,OOO,
+      ,OOOOO, ,OOOOOOOOOOO, ,OOOOO,
+     ,OOOOOOOOOOOOOOOOOOOOOOOOOOOOO,
+      ,OOOOOOOOOOOOOOOOOOOOOOOOOOO,
+       ,OOOOO, ,OOOOOOOOOOO, ,OOOOO,
+        ,OOO,   ,OOOOOOOOO,   ,OOO,
+         ,OO,    ,OOOOOOO,    ,OO,
+          ,O,     ,OOOOO,     ,O,
+           ,       ,OOO,       ,
+            .       ,O,       .
+                     ,
+              ,             ,
+             ,O,           ,O,
+            ,OOO,         ,OOO,
+           ,OOOOO,       ,OOOOO,
+          ,OOOOOOO,     ,OOOOOOO,
+         ,OOOOOOOOO,   ,OOOOOOOOO,
+        ,OOOOOOOOOOOOOOOOOOOOOOOOO,
+         ,OOOOOOOOOOOOOOOOOOOOOOO,
+          ,OOOOOOOOOOOOOOOOOOOOO,
+           ,OOOOOOOOOOOOOOOOOOO,
+            ,OOOOOOOOOOOOOOOOO,
+             ,OOOOOOOOOOOOOOO,
+              ,OOOOOOOOOOOOO,
+               ,OOOOOOOOOOO,
+                ,OOOOOOOOO,
+                 ,OOOOOOO,
+                  ,OOOOO,
+                   ,OOO,
+                    ,O,
+                     ,

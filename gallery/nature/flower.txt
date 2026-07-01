@@ -1,0 +1,35 @@
+# @author Terminal Art Gallery
+# @tag nature
+# @tag plant
+# @tag beautiful
+# @desc A blooming lotus flower with layered petals
+           .---.
+          /     \
+         /  .-.  \
+        /  /   \  \
+       /   \   /   \
+      /     '-'     \
+     /   .-------.   \
+    /   /         \   \
+   /   /   .---.   \   \
+  /   /   /     \   \   \
+ |   |   |  .-.  |   |   |
+ |   |   | /   \ |   |   |
+ |   |    |\   /|    |   |
+  \   \   | '-' |   /   /
+   \   \   \   /   /   /
+    \   \   '--'   /   /
+     \   '--------'   /
+      \               /
+       \             /
+        \     _     /
+         \   ( )   /
+          \   |   /
+           \  |  /
+            \ | /
+             \|/
+              |
+              |
+           ~~~~~~~~
+           ~ lotus ~
+           ~~~~~~~~

@@ -1,0 +1,104 @@
+{
+  "total": 11,
+  "artworks": [
+    {
+      "id": "cat",
+      "title": "Cute Cat",
+      "author": "Terminal Art Gallery",
+      "category": "animals",
+      "tags": ["animal", "cute"],
+      "description": "A cute sitting cat with big eyes and whiskers",
+      "preview": "      /\\_/\\\n     ( o.o )\n      > ^ <\n     /     \\\n    /       \\\n   |  _   _  |\n   | | | | | |\n   |_| |_| |_|\n      |   |\n      meow!"
+    },
+    {
+      "id": "owl",
+      "title": "Wise Owl",
+      "author": "Terminal Art Gallery",
+      "category": "animals",
+      "tags": ["animal", "bird"],
+      "description": "A wise owl perched on a branch under the moonlight",
+      "preview": "          ___\n        .'   '.\n       /  o o  \\\n      |    ^    |\n       \\  '-'  /\n        '.____.'\n       /        \\\n      /   ||   \\\n      hoot!"
+    },
+    {
+      "id": "dragon",
+      "title": "Mighty Dragon",
+      "author": "Terminal Art Gallery",
+      "category": "animals",
+      "tags": ["animal", "mythical", "epic"],
+      "description": "A mighty dragon breathing fire",
+      "preview": "                         ___\n                 ______/     \\______\n                /      \\     /      \\\n               /   o     o   V   o     o   \\\n              /              |              \\\n                            ROAR!"
+    },
+    {
+      "id": "fish",
+      "title": "Tropical Fish",
+      "author": "Terminal Art Gallery",
+      "category": "animals",
+      "tags": ["animal", "sea"],
+      "description": "A colorful tropical fish swimming through coral",
+      "preview": "               .-\"\"\"\"-.\n             .'        '.\n            /   O    O   \\\n           |      __      |\n            \\    \\__/    /\n             '.        .'\n               '------'\n              blub!"
+    },
+    {
+      "id": "tree",
+      "title": "Old Oak Tree",
+      "author": "Terminal Art Gallery",
+      "category": "nature",
+      "tags": ["nature", "plant"],
+      "description": "A majestic old oak tree with spreading branches",
+      "preview": "               /\\\n              /  \\\n             /    \\\n            /      \\\n           /   /\\   \\\n          /   /  \\   \\\n         /   /    \\   \\\n            |        ||\n            |        ||\n            old oak"
+    },
+    {
+      "id": "flower",
+      "title": "Lotus Flower",
+      "author": "Terminal Art Gallery",
+      "category": "nature",
+      "tags": ["nature", "plant", "beautiful"],
+      "description": "A blooming lotus flower with layered petals",
+      "preview": "           .---.\n          /     \\\n         /  .-.  \\\n        /  /   \\  \\\n       /   \\   /   \\\n      /     '-'     \\\n     /   .-------.   \\\n              |\n           ~ lotus ~"
+    },
+    {
+      "id": "mountain",
+      "title": "Mountain Range",
+      "author": "Terminal Art Gallery",
+      "category": "nature",
+      "tags": ["nature", "landscape", "epic"],
+      "description": "A towering mountain range with snow-capped peaks",
+      "preview": "                     /\\\n                    /  \\\n                   /    \\\n                  /      \\\n                 /   /\\   \\\n                /   /  \\   \\\n               /   /    \\   \\\n              /   /  /\\  \\   \\\n             /   /  /  \\  \\   \\\n              mountains"
+    },
+    {
+      "id": "sun",
+      "title": "Radiant Sun",
+      "author": "Terminal Art Gallery",
+      "category": "nature",
+      "tags": ["nature", "sky", "warm"],
+      "description": "A radiant sun with bold rays spreading across the sky",
+      "preview": "              \\   |   /\n               \\  |  /\n                \\ | /\n          ----====****====----\n        ----    ******    ----\n       ---    **********    ---\n      --    **************    --\n              ~ sun ~"
+    },
+    {
+      "id": "spiral",
+      "title": "Hypnotic Spiral",
+      "author": "Terminal Art Gallery",
+      "category": "abstract",
+      "tags": ["abstract", "geometric", "pattern"],
+      "description": "A hypnotic spiral pattern that draws the eye inward",
+      "preview": "                @@@@@\n             @@@     @@@\n           @@           @@\n         @@               @@\n        @   @@@@@@@@@@@     @\n       @  @@@         @@@    @\n      @  @@             @@    @\n     @  @                 @    @\n    @  @    @@@@@@@@@@@    @    @\n         spiral"
+    },
+    {
+      "id": "wave",
+      "title": "Flowing Wave",
+      "author": "Terminal Art Gallery",
+      "category": "abstract",
+      "tags": ["abstract", "fluid", "motion"],
+      "description": "A flowing sine wave with smooth oscillations",
+      "preview": "    ~    ~    ~    ~    ~    ~    ~    ~\n   ~ ~  ~ ~  ~ ~  ~ ~  ~ ~  ~ ~  ~ ~  ~\n  ~   ~~   ~~   ~~   ~~   ~~   ~~   ~~   ~\n ~                                       ~\n~                                         ~\n                                            ~\n       wave"
+    },
+    {
+      "id": "star",
+      "title": "Star Pattern",
+      "author": "Terminal Art Gallery",
+      "category": "abstract",
+      "tags": ["abstract", "geometric", "celestial"],
+      "description": "A five-pointed star with intricate geometric patterns",
+      "preview": "                    .\n                   ,O,\n                  ,OOO,\n         .       ,OOOOO,       .\n        ,O,     ,OOOOOOO,     ,O,\n       ,OOO,   ,OOOOOOOOO,   ,OOO,\n      ,OOOOO, ,OOOOOOOOOOO, ,OOOOO,\n     ,OOOOOOOOOOOOOOOOOOOOOOOOOOOOO,\n      ,OOOOOOOOOOOOOOOOOOOOOOOOOOO,\n         star"
+    }
+  ]
+}
