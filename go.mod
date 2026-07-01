@@ -1,4 +1,4 @@
-module github.com/nicekwell/terminal-art-gallery
+module github.com/Hatsume0202/terminal-art-gallery
 
 go 1.21
 

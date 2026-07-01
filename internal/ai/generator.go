@@ -6,7 +6,7 @@ package ai
 import (
 	"fmt"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
 )
 
 // Generator is the interface for ASCII art generation.

@@ -8,8 +8,8 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ai"
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ai"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
 )
 
 // Page represents a screen in the application.

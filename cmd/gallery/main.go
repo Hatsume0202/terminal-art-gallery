@@ -10,10 +10,10 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ai"
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
-	"github.com/nicekwell/terminal-art-gallery/internal/config"
-	"github.com/nicekwell/terminal-art-gallery/internal/tui"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ai"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/config"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/tui"
 )
 
 func main() {

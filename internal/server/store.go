@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"sync"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
 )
 
 // Store provides persistent storage for artworks.

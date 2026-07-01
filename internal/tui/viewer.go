@@ -7,7 +7,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
 )
 
 // ViewerModel handles the full-screen ASCII art viewer.

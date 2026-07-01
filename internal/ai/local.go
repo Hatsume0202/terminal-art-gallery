@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
 )
 
 // LocalGenerator generates simple ASCII art using templates and random combinations.

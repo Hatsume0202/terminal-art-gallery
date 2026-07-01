@@ -8,8 +8,8 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
-	"github.com/nicekwell/terminal-art-gallery/internal/steganography"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/steganography"
 )
 
 // StegoPanel represents the active panel in the steganography interface.

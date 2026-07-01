@@ -8,9 +8,9 @@ import (
 	"log"
 	"os"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
-	"github.com/nicekwell/terminal-art-gallery/internal/config"
-	"github.com/nicekwell/terminal-art-gallery/internal/server"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/config"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/server"
 )
 
 func main() {

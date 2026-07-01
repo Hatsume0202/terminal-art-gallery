@@ -10,7 +10,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
 )
 
 // Server is the HTTP API server for Terminal Art Gallery.

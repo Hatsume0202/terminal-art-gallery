@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/nicekwell/terminal-art-gallery/internal/ascii"
-	"github.com/nicekwell/terminal-art-gallery/internal/steganography"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/ascii"
+	"github.com/Hatsume0202/terminal-art-gallery/internal/steganography"
 )
 
 // Handlers contains the HTTP handler functions for the API.
